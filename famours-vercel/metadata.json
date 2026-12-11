@@ -1,0 +1,6 @@
+{
+  "name": "FAMOURS — Official K-Pop Lightstick",
+  "description": "Gen-Z Coded K-Pop Merchandise. Light up wassup, light down wassup, LET’S GO! Official FAMOURS K-Pop Lightstick launch platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
